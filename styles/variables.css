@@ -1,0 +1,10 @@
+:root {
+  --index: calc(1vw + 1vh);
+  --swiper-theme-color: #5d6166;
+  --swiper-navigation-size: 30px;
+  --swiper-navigation-sides-offset: 40px;
+  --swiper-pagination-bottom: 20px;
+  --swiper-pagination-color: #b5b7bb;
+  --swiper-pagination-bullet-inactive-color: #5a5757;
+  --swiper-pagination-bullet-inactive-opacity: 1;
+}
